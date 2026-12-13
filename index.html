@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Колабри — Поддержка / Support</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1a1c1e;
+      --muted: #5f6672;
+      --border: #e5e7eb;
+      --cobalt: #2d5bff;
+      --lime: #c8f169;
+      --lime-text: #1a2406;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111315;
+        --card: #1a1c1e;
+        --text: #f2f4f7;
+        --muted: #9aa2b1;
+        --border: #2a2e33;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    .hero {
+      background: var(--cobalt);
+      color: #ffffff;
+      border-radius: 24px;
+      padding: 32px 28px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--lime);
+      color: var(--lime-text);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 32px;
+      line-height: 1.2;
+    }
+    .hero p {
+      margin: 0;
+      opacity: 0.92;
+      font-size: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 20px;
+    }
+    h3 {
+      margin: 16px 0 6px;
+      font-size: 16px;
+    }
+    p { margin: 0 0 10px; color: var(--muted); }
+    p strong { color: var(--text); }
+    .btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      background: var(--text);
+      color: var(--bg);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+    }
+    .links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+      font-size: 14px;
+    }
+    .links a {
+      color: var(--cobalt);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .links a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <span class="badge">iOS · CRM для блогеров</span>
+      <h1>Колабри</h1>
+      <p>Все рекламные сотрудничества, публикации, бартер, частичные оплаты и календарь релизов — в одном спокойном приложении на iPhone.</p>
+    </section>
+
+    <section class="card">
+      <h2>Поддержка / Support</h2>
+      <p>Если нашли ошибку, хотите предложить идею или возник вопрос по синхронизации iCloud — напишите нам, мы ответим как можно быстрее.</p>
+      <p><strong>Email:</strong> <a href="mailto:s.matthew.working@gmail.com">s.matthew.working@gmail.com</a></p>
+      <a class="btn" href="mailto:s.matthew.working@gmail.com?subject=Kolabri%20Support">Написать в поддержку</a>
+    </section>
+
+    <section class="card">
+      <h2>Частые вопросы</h2>
+
+      <h3>Где хранятся мои данные?</h3>
+      <p>Все проекты, публикации, задачи и записи об оплатах хранятся локально на вашем iPhone и автоматически синхронизируются через ваш личный Apple iCloud (CloudKit). У разработчика нет доступа к вашим данным.</p>
+
+      <h3>Как работают уведомления?</h3>
+      <p>Все напоминания (утренняя сводка, публикации и задачи со временем, дедлайны, контроль оплат и доставки товара) планируются локально прямо на iPhone. Денежные суммы и контакты менеджеров никогда не отображаются в текстах уведомлений.</p>
+
+      <h3>Как перенести данные на новый iPhone?</h3>
+      <p>Войдите в тот же Apple Account с включённым iCloud и установите Колабри — данные загрузятся автоматически.</p>
+    </section>
+
+    <section class="card">
+      <h2>English Summary (App Support)</h2>
+      <p><strong>Kolabri</strong> is a personal collaboration &amp; content CRM for creators on iOS. Manage brand deals, barter agreements, publication schedules, partial payments, tasks, and local reminders with private Apple iCloud sync.</p>
+      <p>For assistance or feedback, contact <a href="mailto:s.matthew.working@gmail.com">s.matthew.working@gmail.com</a>.</p>
+    </section>
+
+    <nav class="links">
+      <a href="./privacy.html">Политика конфиденциальности / Privacy Policy</a>
+    </nav>
+  </main>
+</body>
+</html>
